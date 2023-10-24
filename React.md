@@ -29,7 +29,7 @@ Um componente é justamente uma função que retorna um trecho de HTML. No react
 
 Outra coisa interessante do JSX é que podemos misturar JavaScript e HTML ao mesmo tempo.
 
-Vamos à prática: Dentro da pasta `src` crie um arquivo chamado `Hello` com a extensão `.jsx`.
+Vamos à prática: Dentro da pasta `src` crie um arquivo chamado `SayHello` com a extensão `.jsx`.
 
 Um componente react sempre deve seguir a convenção `PascalCase` que consiste em todas as palavras terem a primeira letra maíuscula.
 Por exemplo:
@@ -43,11 +43,27 @@ Dentro do arquivo escreva uma função que retorna um título de nível 1 com o 
 Logo após faça com que essa função possa ser chamada por qualquer outro arquivo do projeto. Isso se chama `exportação` e usamos as palavras reservadas `export` e `default` para exportar uma função.
 
 ```jsx
-function Hello() {
+function SayHello() {
   return(
     <h1>Hello</h1>
   )
 }
 
-export default Hello
+export default SayHello
 ```
+
+No arquivo `App.jsx` importe o componente `SayHello` para que possamos usá-lo.
+
+```jsx
+import SayHello from './SayHello'
+```
+
+Depois troque retorno da função `App` para o componente que acabou de criar:
+
+```jsx
+return (
+    <SayHello />
+  )
+```
+
+Agora tente renderizar 5 vezes o mesmo componente e veja o que acontece na tela.
