@@ -6,6 +6,13 @@ React é uma biblioteca JavaScript de código aberto utilizada para construir in
 
 Para criar um projeto React precisamos do [Node JS](https://github.com/conexoes-perifericas/react/wiki/Node-JS) instalado no computador. Por questões de tempo e praticidade, neste curso iremos usar o [Replit](https://github.com/conexoes-perifericas/react/wiki/Replit) como plataforma padrão para rodar os projetos.
 
+## Estrutura de pastas
+
+Um projeto react é composto de diversas pastas e arquivos.
+
+- `package.json` - este arquivo detém informações cruciais para o funcionamento do projeto, como pacotes necessários, scripts, licenças etc...
+- `src` - pasta onde deve ficar todo o código do projeto.
+
 ## Componente React
 
 Em react tudo é componente! Pequenas partes onde podemos encapsular/guardar códigos e reutilizar sempre que necessário.
@@ -18,4 +25,22 @@ Existem duas formas de criar componentes. Componentes baseados em classes e base
 
 Vamos focar em componentes funcionais, visto que é a forma mais moderna de escrever componentes.
 
-Um componente é justamente uma função que retorna um trecho de HTML.
+Um componente é justamente uma função que retorna um trecho de HTML. No react usamos uma sintaxe diferente que chamamos de JSX. Lembra que no HTML escrevemos os elementos e o navegador interpreta o código e transforma em site? Pois bem, um arquivo JSX é lido pelo Node JS e só depois é transformado em um arquivo HTML simples.
+
+Outra coisa interessante do JSX é que podemos misturar JavaScript e HTML ao mesmo tempo.
+
+Vamos à prática: Crie um arquivo com extensão `.jsx` iniciando o nome com letra maiúscula.
+
+Dentro do arquivo escreva uma função que retorna um título de nível 1 com o texto `Hello`.
+
+Logo após faça com que essa função possa ser chamada por qualquer outro arquivo do projeto. Isso se chama `exportação` e usamos as palavras reservadas `export` e `default`.
+
+```jsx
+function SayHello() {
+  return(
+    <h1>Hello</h1>
+  )
+}
+
+export default SayHello
+```
