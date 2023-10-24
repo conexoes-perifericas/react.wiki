@@ -29,18 +29,19 @@ Um componente é justamente uma função que retorna um trecho de HTML. No react
 
 Outra coisa interessante do JSX é que podemos misturar JavaScript e HTML ao mesmo tempo.
 
-Vamos à prática: Crie um arquivo com extensão `.jsx` iniciando o nome com letra maiúscula.
+Vamos à prática: Crie um arquivo chamado `Hello` com extensão `.jsx`.
+Obs.: sempre iniciando o nome do arquivo com letra maiúscula.
 
-Dentro do arquivo escreva uma função que retorna um título de nível 1 com o texto `Hello`.
+Dentro do arquivo escreva uma função que retorna um título de nível 1 com o texto `Hello`. O nome dessa função sempre deve ter exatamente o mesmo nome do arquivo, inclusive as letras maiúsculas e minúsculas.
 
-Logo após faça com que essa função possa ser chamada por qualquer outro arquivo do projeto. Isso se chama `exportação` e usamos as palavras reservadas `export` e `default`.
+Logo após faça com que essa função possa ser chamada por qualquer outro arquivo do projeto. Isso se chama `exportação` e usamos as palavras reservadas `export` e `default` para exportar uma função.
 
 ```jsx
-function SayHello() {
+function Hello() {
   return(
     <h1>Hello</h1>
   )
 }
 
-export default SayHello
+export default Hello
 ```
