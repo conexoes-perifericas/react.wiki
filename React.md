@@ -4,7 +4,7 @@ React é uma biblioteca JavaScript de código aberto utilizada para construir in
 
 ## Criando um projeto React
 
-Lorem ipsum...
+Para criar um projeto React precisamos do [Node JS](https://github.com/conexoes-perifericas/react/wiki/Node-JS) instalado no computador. Por questões de tempo e praticidade, neste curso iremos usar o [Replit](https://github.com/conexoes-perifericas/react/wiki/Replit) como plataforma padrão para rodar os projetos.
 
 ## Componente React
 
