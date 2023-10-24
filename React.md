@@ -1,3 +1,13 @@
+# React
+
+React é uma biblioteca JavaScript de código aberto utilizada para construir interfaces de usuário interativas e reativas. Ela foi desenvolvida pelo Facebook e é amplamente utilizada para desenvolver aplicações web modernas e single-page applications (SPA).
+
+## Criando um projeto React
+
+Lorem ipsum...
+
+## Componente React
+
 Em react tudo é componente! Pequenas partes onde podemos encapsular/guardar códigos e reutilizar sempre que necessário.
 
 ![Perfil Instagram](https://cdn.mos.cms.futurecdn.net/WhUURW2oz94Un9nWSGekQU.jpg)
