@@ -29,7 +29,9 @@ Um componente é justamente uma função que retorna um trecho de HTML. No react
 
 Outra coisa interessante do JSX é que podemos misturar JavaScript e HTML ao mesmo tempo.
 
-Vamos à prática: Dentro da pasta `src` crie um arquivo chamado `SayHello` com a extensão `.jsx`.
+### Vamos à prática
+
+Dentro da pasta `src` crie um arquivo chamado `SayHello` com a extensão `.jsx`.
 
 Um componente react sempre deve seguir a convenção `PascalCase` que consiste em todas as palavras terem a primeira letra maíuscula.
 Por exemplo:
