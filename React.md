@@ -35,7 +35,7 @@ Um componente react sempre deve seguir a convenção `PascalCase` que consiste e
 Por exemplo:
 
 - Frevo de rua -> `FrevoDeRua`
-- Arial Silva -> `ArielSilva`
+- Ariel Silva -> `ArielSilva`
 - Carro -> `Carro`
 
 Dentro do arquivo escreva uma função que retorna um título de nível 1 com o texto `Hello`. O nome dessa função sempre deve ter exatamente o mesmo nome do arquivo, inclusive as letras maiúsculas e minúsculas.
