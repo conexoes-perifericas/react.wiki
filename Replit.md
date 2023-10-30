@@ -31,3 +31,11 @@ Na página inicial, no lado esquerdo superior do site clique em `My Repls`
 1. Clique no botão `Run` no canto superior da página do projeto
 2. Visualize o seu site na aba `Webview`
 3. Se preferir ver numa aba isolada clique no botão que parece uma seta, deixe o mouse em cima e certifique-se que a mensagem `Open in a new tab` aparece e clique
+
+## Entendendo um projeto React no Replit
+
+Na raíz do projeto temos algumas pastas e arquivos.
+
+`index.html` -> este é o arquivo html inicial. Perceba que dentro da tag `<body>` temos uma `<div>` com o id `root`, e logo abaixo uma tag `<script>` apontando para o arquivo `/src/index.jsx`.
+
+`src/index.jsx` ->
