@@ -12,7 +12,30 @@ Usaremos duas _palavras reservadas_ para declarar variáveis. `let` oi `const`.
 ### Tipos Primitivos
 
 `string` (texto) -> exemplo: "qualquer texto", 'aspas simples', \`acento grave (crase)\`
+
 `number` (numero) -> 123, 12.48 , 10000
+
 `boolean` (booleano) -> true, false, "true"
+
 `null` (nulo)
+
 `undefined` (indefinido)
+
+### Tipos complexos
+
+`Array` -> uma lista de dados ordenados pelo índice, sempre começando pelo index 0.
+
+Como identificar um array? Sempre entre colchetes onde os elementos são separados por vírgula
+->
+
+```javascript
+const minhaLista = [21, 54, 154, 54, "pc", 'maça', true]
+```
+Como acessar um elemento específico de um array?
+-> nome da variável + colchetes com 0 índice dentro
+
+```javascript
+minhaLista[3] // 54
+```
+
+`Objeto` -> é uma coleção de pares de chave e valor, nos quais cada chave está associada a um determinado valor. Esse tipo de estrutura permite armazenar e acessar informações de forma eficiente, fornecendo uma maneira conveniente de organizar dados relacionados.
