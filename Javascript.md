@@ -39,3 +39,9 @@ minhaLista[3] // 54
 ```
 
 `Objeto` -> é uma coleção de pares de chave e valor, nos quais cada chave está associada a um determinado valor. Esse tipo de estrutura permite armazenar e acessar informações de forma eficiente, fornecendo uma maneira conveniente de organizar dados relacionados.
+
+## Nullish Coalescing
+
+[Link MDN](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing)
+
+O operador de coalescência nula (`??`) é um operador lógico que retorna o seu operando do lado direito quando o seu operador do lado esquerdo é [`null`](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/null) ou [`undefined`](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/undefined). Caso contrário, ele retorna o seu operando do lado esquerdo.
