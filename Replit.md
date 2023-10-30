@@ -36,6 +36,12 @@ Na página inicial, no lado esquerdo superior do site clique em `My Repls`
 
 Na raíz do projeto temos algumas pastas e arquivos.
 
-`index.html` -> este é o arquivo html inicial. Perceba que dentro da tag `<body>` temos uma `<div>` com o id `root`, e logo abaixo uma tag `<script>` apontando para o arquivo `/src/index.jsx`.
+`index.html` -> este é o arquivo html inicial. Perceba que dentro da tag `<body>` temos uma `<div>` com o id `root`, e logo abaixo uma tag `<script>` apontando para o arquivo `/src/index.jsx`. E dentro da tag `<head>` temos uma tag `<link>` apontando para o arquivo `index.css`
 
-`src/index.jsx` ->
+`index.css` -> arquivo CSS genérico para todo o projeto, recomendável adicionar apenas estilos globais.
+
+`src/index.jsx` -> arquivo criado automaticamente pelo React, responsável por injetar dinamicamente todo código `html` gerado dentro da `div` com o id `root`.
+
+`src/App.jsx` -> componente principal de um projeto React. Todas as páginas de um projeto se originam dele.
+
+
