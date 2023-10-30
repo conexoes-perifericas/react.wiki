@@ -45,3 +45,21 @@ minhaLista[3] // 54
 [Link MDN](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing)
 
 O operador de coalescência nula (`??`) é um operador lógico que retorna o seu operando do lado direito quando o seu operador do lado esquerdo é [`null`](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/null) ou [`undefined`](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/undefined). Caso contrário, ele retorna o seu operando do lado esquerdo.
+
+## Desestruturação
+
+[Link MDN](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
+
+## Parâmetros Rest
+
+[Link MDN](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Functions/rest_parameters)
+
+## Short Syntax
+
+## Optional Chaining
+
+## Métodos de Array
+
+## Template literals
+
+## Promises
