@@ -38,7 +38,7 @@ Na raíz do projeto temos algumas pastas e arquivos.
 
 **index.html**: este é o arquivo html inicial. Perceba que dentro da tag `<body>` temos uma `<div>` com o id `root`, e logo abaixo uma tag `<script>` apontando para o arquivo `/src/index.jsx`. E dentro da tag `<head>` temos uma tag `<link>` apontando para o arquivo `index.css`
 
-**index.css**: arquivo CSS genérico para todo o projeto, recomendável adicionar apenas estilos globais.
+**src/App.css**: arquivo CSS genérico para todo o projeto, recomendável adicionar apenas estilos globais.
 
 **src/index.jsx**: arquivo criado automaticamente pelo React, responsável por injetar dinamicamente todo código `html` gerado dentro da `div` com o id `root`.
 
