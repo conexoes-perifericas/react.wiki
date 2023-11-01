@@ -1,5 +1,9 @@
 # Projeto Final
 
+O Projeto Final do conexões periféricas deve ter um tema e atender a alguns requisitos técnicos.
+
+O tema pode ser relacionado aos direitos da juventude, [aqui o link para um documento da SEJUV](https://drive.google.com/file/d/1SjdkfOGMX_fHoU7BddSObCMzb44JhKoz/view?usp=sharing), ou um tema escolhido pela equipe.
+
 ## Grupos: 
 
 ### Grupo 01
