@@ -29,6 +29,8 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 **TEMA**: A definir
 * Wanderson
+* Rafaela Oliveira
+* Kleber Lucas
 
 #### Grupo 05
 
@@ -36,3 +38,5 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Lucas Alencar
 * Lucas Lima
 * Mila Beatriz
+* Yuki
+* Maria Clara
