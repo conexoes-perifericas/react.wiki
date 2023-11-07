@@ -10,6 +10,9 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 **TEMA**: A definir
 * Kalua
+* Maria Clara França
+* Vitória Régia
+* Uézila Silva
 
 #### Grupo 02
 
@@ -23,8 +26,10 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 #### Grupo 03
 
 **TEMA**: A definir
-* Vitória
-* Gabriely Matias (Gah)
+* William José
+* Yasmin Luiza
+* Yuri Severiano
+* Manuela Guimarães
 
 #### Grupo 04
 
@@ -33,6 +38,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Rafaela Oliveira
 * Kleber Lucas
 * Ayana
+* Gabriely Matias (Gah)
 
 #### Grupo 05
 
@@ -40,5 +46,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Lucas Alencar
 * Lucas Lima
 * Mila Beatriz
-* Yuki
-* Maria Clara
+* Yuki Peterson
+* Maria Clara Nascimento
+
+====== FALTA
