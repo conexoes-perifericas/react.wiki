@@ -15,6 +15,10 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 **TEMA**: A definir
 * Ayanami
+* Lohan
+* Renato Vilão
+* Thalia
+* João Marcos
 
 #### Grupo 03
 
