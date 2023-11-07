@@ -33,4 +33,6 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 #### Grupo 05
 
 **TEMA**: A definir
-* Lucas
+* Lucas Alencar
+* Lucas Lima
+* Mila Beatriz
