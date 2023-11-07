@@ -24,6 +24,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 **TEMA**: A definir
 * Vitória
+* Gabriely Matias (Gah)
 
 #### Grupo 04
 
@@ -31,6 +32,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Wanderson
 * Rafaela Oliveira
 * Kleber Lucas
+* Ayana
 
 #### Grupo 05
 
