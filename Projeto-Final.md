@@ -28,7 +28,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 **TEMA**: A definir
 * William José
 * Yasmin Luiza
-* Yuri Severiano
+* Gabriely Matias (Gah)
 * Manuela Guimarães
 
 #### Grupo 04
@@ -38,7 +38,8 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Rafaela Oliveira
 * Kleber Lucas
 * Ayana
-* Gabriely Matias (Gah)
+* Yuri Severiano
+
 
 #### Grupo 05
 
