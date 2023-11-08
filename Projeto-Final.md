@@ -13,6 +13,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Maria Clara França
 * Vitória Régia
 * Uézila Silva
+* Manuela Guimarães
 
 #### Grupo 02
 
@@ -28,7 +29,6 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 **TEMA**: A definir
 * William José
 * Yasmin Luiza
-* Gabriely Matias (Gah)
 * Yuri Severiano
 
 
@@ -39,7 +39,8 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Rafaela Oliveira
 * Kleber Lucas
 * Ayana
-* Manuela Guimarães
+* Gabriely Matias (Gah)
+* Thais Costa
 
 
 #### Grupo 05
