@@ -8,7 +8,8 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 #### Grupo 01
 
-**TEMA**: A definir
+**TEMA**: Escola de Artes
+[https://replit.com/@kaluadelis/Escola-de-Artes-Joao-Pernambuco](Link Projeto)
 * Kalua
 * Maria Clara França
 * Vitória Régia
@@ -17,7 +18,8 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 #### Grupo 02
 
-**TEMA**: A definir
+**TEMA**: Centro de Saúde
+[Link Projeto](https://replit.com/@theamethystgemu/CentrosDeSaude)
 * Ayanami
 * Lohan
 * Renato Vilão
