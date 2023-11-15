@@ -9,7 +9,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 #### Grupo 01
 
 **TEMA**: Escola de Artes
-[https://replit.com/@kaluadelis/Escola-de-Artes-Joao-Pernambuco](Link Projeto)
+[Link Projeto](https://replit.com/@kaluadelis/Escola-de-Artes-Joao-Pernambuco)
 * Kalua
 * Maria Clara França
 * Vitória Régia
