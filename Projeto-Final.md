@@ -45,7 +45,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 #### Grupo 05
 
-**TEMA**: A definir
+**TEMA**: A definir [Link Projeto](https://github.com/dev-Alencar/projeto_conexoes/tree/main/project-conection)
 * Lucas Alencar
 * Lucas Lima
 * Mila Beatriz
