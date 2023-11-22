@@ -40,8 +40,6 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 * Wanderson
 * Rafaela Oliveira
 * Kleber Lucas
-* Ayana
-* Gabriely Matias (Gah)
 * Thais Costa
 
 
