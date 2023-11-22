@@ -28,7 +28,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 #### Grupo 03
 
-**TEMA**: A definir
+**TEMA**: Sustentabilidade [Link Projeto](https://replit.com/@williammendes04/ProjetoFinal)
 * William José
 * Yasmin Luiza
 * Yuri Severiano
@@ -36,7 +36,7 @@ O tema pode ser relacionado aos direitos da juventude, [aqui o link para um docu
 
 #### Grupo 04
 
-**TEMA**: A definir
+**TEMA**: Empregabilidade
 * Wanderson
 * Rafaela Oliveira
 * Kleber Lucas
